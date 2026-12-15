@@ -36,7 +36,7 @@ El reajuste cuesta algo de rendimiento en DeepDarts (D1 92,0 → 86,1 %, D2 72,7
 ```
 flechettes.py                 código común (geometría, homografía, puntuación, datos, métricas)
 notebooks/
-  Flechettes_01_donnees_et_geometrie.ipynb   datos, particiones y geometría de la diana
+  Flechettes_01_datos_y_geometria.ipynb      datos, particiones y geometría de la diana
   Flechettes_02_calibracion_clasica.ipynb    calibración con visión clásica (Hough, color, homografía)
   Flechettes_03_detection_par_patchs.ipynb   clasificadores de parches 32x32 (MLP, HOG+SVM, CNN, DINOv2)
   Flechettes_04_ventana_deslizante.ipynb     de los parches a la imagen entera (ventana deslizante + NMS)
@@ -45,13 +45,13 @@ notebooks/
   Flechettes_06b_VLM.ipynb                   modelo de visión-lenguaje Qwen2-VL-2B
   Flechettes_fotos_propias.ipynb             de nuestras anotaciones al formato DeepDarts
   Flechettes_07_YOLO_propias.ipynb           YOLO reajustado con nuestras fotos
-herramientas/Annotateur_flechettes.html     anotador en el navegador (4 calibraciones + puntas)
+herramientas/Anotador_dardos.html          anotador en el navegador (4 calibraciones + puntas)
 datos/annotations.json                       anotaciones de las fotos del bar
 datos/annotations_2.json                     anotaciones de las fotos de nuestra diana
 figuras/                                     figuras de la memoria
 ```
 
-Los cuadernos se guardan **ejecutados**, con sus salidas. El cuaderno 01 está redactado en francés; los demás, en español.
+Los cuadernos se guardan **ejecutados**, con sus salidas.
 
 ## Cómo reproducir
 
@@ -72,7 +72,7 @@ La semilla aleatoria es `SEED = 0` (en `flechettes.py`).
 ## Datos
 
 - **DeepDarts:** imágenes y etiquetas del conjunto publicado por los autores del artículo ([repositorio deep-darts](https://github.com/wmcnally/deep-darts)). No se incluyen en este repositorio.
-- **Fotos propias:** 81 fotos de nuestra diana electrónica y unas 20 de una diana de bar, anotadas con `herramientas/Annotateur_flechettes.html`. Las anotaciones están en `datos/`. Las fotos no se publican; están disponibles bajo petición.
+- **Fotos propias:** 81 fotos de nuestra diana electrónica y unas 20 de una diana de bar, anotadas con `herramientas/Anotador_dardos.html`. Las anotaciones están en `datos/`. Las fotos no se publican; están disponibles bajo petición.
 
 ## Referencias
 
