@@ -1,0 +1,17 @@
+# Probado en Google Colab (Python 3.12, GPU T4). Versiones mínimas orientativas.
+numpy
+pandas
+matplotlib
+scipy
+scikit-learn
+scikit-image
+opencv-python
+pillow
+joblib
+torch
+torchvision
+ultralytics>=8.3        # YOLO11
+segment-anything @ git+https://github.com/facebookresearch/segment-anything.git
+transformers>=4.45      # Qwen2-VL
+accelerate
+qwen-vl-utils
