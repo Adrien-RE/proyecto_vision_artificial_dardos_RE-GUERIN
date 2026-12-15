@@ -1,0 +1,16 @@
+# Datos y modelos (no se versionan)
+*.zip
+*.pt
+*.pth
+runs/
+resultats/
+propias/
+deepdarts/
+# Fotos originales
+*.jpeg
+IMG_*.jpg
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
